@@ -1,0 +1,100 @@
+{
+  "studies": {
+    "OSD-561": {
+      "study_files": [
+        {
+          "file_name": "OSD-561_metadata_OSD-561-ISA.zip",
+          "file_size": 187288,
+          "remote_url": "/geode-py/ws/studies/OSD-561/download?source=datamanager&file=OSD-561_metadata_OSD-561-ISA.zip",
+          "restricted": false,
+          "date_updated": 1771399224.291
+        },
+        {
+          "file_name": "GLDS-556_rna_seq_differential_expression_GLbulkRNAseq.csv",
+          "file_size": 57949230,
+          "remote_url": "/geode-py/ws/studies/OSD-561/download?source=datamanager&file=GLDS-556_rna_seq_differential_expression_GLbulkRNAseq.csv",
+          "restricted": false,
+          "date_updated": 1752814432.738
+        },
+        {
+          "file_name": "GLDS-556_rna_seq_contrasts_GLbulkRNAseq.csv",
+          "file_size": 2963,
+          "remote_url": "/geode-py/ws/studies/OSD-561/download?source=datamanager&file=GLDS-556_rna_seq_contrasts_GLbulkRNAseq.csv",
+          "restricted": false,
+          "date_updated": 1752814432.801
+        },
+        {
+          "file_name": "GLDS-556_rna_seq_SampleTable_GLbulkRNAseq.csv",
+          "file_size": 1698,
+          "remote_url": "/geode-py/ws/studies/OSD-561/download?source=datamanager&file=GLDS-556_rna_seq_SampleTable_GLbulkRNAseq.csv",
+          "restricted": false,
+          "date_updated": 1752814432.93
+        }
+      ]
+    },
+    "OSD-562": {
+      "study_files": [
+        {
+          "file_name": "OSD-562_metadata_OSD-562-ISA.zip",
+          "file_size": 191083,
+          "remote_url": "/geode-py/ws/studies/OSD-562/download?source=datamanager&file=OSD-562_metadata_OSD-562-ISA.zip",
+          "restricted": false,
+          "date_updated": 1771394504.018
+        },
+        {
+          "file_name": "GLDS-557_rna_seq_differential_expression_GLbulkRNAseq.csv",
+          "file_size": 91097697,
+          "remote_url": "/geode-py/ws/studies/OSD-562/download?source=datamanager&file=GLDS-557_rna_seq_differential_expression_GLbulkRNAseq.csv",
+          "restricted": false,
+          "date_updated": 1752800370.347
+        },
+        {
+          "file_name": "GLDS-557_rna_seq_contrasts_GLbulkRNAseq.csv",
+          "file_size": 6143,
+          "remote_url": "/geode-py/ws/studies/OSD-562/download?source=datamanager&file=GLDS-557_rna_seq_contrasts_GLbulkRNAseq.csv",
+          "restricted": false,
+          "date_updated": 1752800370.55
+        },
+        {
+          "file_name": "GLDS-557_rna_seq_SampleTable_GLbulkRNAseq.csv",
+          "file_size": 1783,
+          "remote_url": "/geode-py/ws/studies/OSD-562/download?source=datamanager&file=GLDS-557_rna_seq_SampleTable_GLbulkRNAseq.csv",
+          "restricted": false,
+          "date_updated": 1752800370.688
+        }
+      ]
+    },
+    "OSD-613": {
+      "study_files": [
+        {
+          "file_name": "OSD-613_metadata_OSD-613-ISA.zip",
+          "file_size": 146807,
+          "remote_url": "/geode-py/ws/studies/OSD-613/download?source=datamanager&file=OSD-613_metadata_OSD-613-ISA.zip",
+          "restricted": false,
+          "date_updated": 1771399140.807
+        },
+        {
+          "file_name": "GLDS-589_rna_seq_differential_expression_GLbulkRNAseq.csv",
+          "file_size": 42765510,
+          "remote_url": "/geode-py/ws/studies/OSD-613/download?source=datamanager&file=GLDS-589_rna_seq_differential_expression_GLbulkRNAseq.csv",
+          "restricted": false,
+          "date_updated": 1753154036.427
+        },
+        {
+          "file_name": "GLDS-589_rna_seq_contrasts_GLbulkRNAseq.csv",
+          "file_size": 1283,
+          "remote_url": "/geode-py/ws/studies/OSD-613/download?source=datamanager&file=GLDS-589_rna_seq_contrasts_GLbulkRNAseq.csv",
+          "restricted": false,
+          "date_updated": 1753154036.56
+        },
+        {
+          "file_name": "GLDS-589_rna_seq_SampleTable_GLbulkRNAseq.csv",
+          "file_size": 1023,
+          "remote_url": "/geode-py/ws/studies/OSD-613/download?source=datamanager&file=GLDS-589_rna_seq_SampleTable_GLbulkRNAseq.csv",
+          "restricted": false,
+          "date_updated": 1753154036.759
+        }
+      ]
+    }
+  }
+}

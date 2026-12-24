@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ENSMUSG00000064341",
+    "display_name": "mt-Nd1",
+    "seq_region_name": "MT",
+    "species": "mus_musculus",
+    "source": "https://rest.ensembl.org/lookup/id/ENSMUSG00000064341?content-type=application/json"
+  },
+  {
+    "id": "ENSMUSG00000064345",
+    "display_name": "mt-Nd2",
+    "seq_region_name": "MT",
+    "species": "mus_musculus",
+    "source": "https://rest.ensembl.org/lookup/id/ENSMUSG00000064345?content-type=application/json"
+  },
+  {
+    "id": "ENSMUSG00000064354",
+    "display_name": "mt-Co2",
+    "seq_region_name": "MT",
+    "species": "mus_musculus",
+    "source": "https://rest.ensembl.org/lookup/id/ENSMUSG00000064354?content-type=application/json"
+  },
+  {
+    "id": "ENSMUSG00000064356",
+    "display_name": "mt-Atp8",
+    "seq_region_name": "MT",
+    "species": "mus_musculus",
+    "source": "https://rest.ensembl.org/lookup/id/ENSMUSG00000064356?content-type=application/json"
+  },
+  {
+    "id": "ENSMUSG00000064357",
+    "display_name": "mt-Atp6",
+    "seq_region_name": "MT",
+    "species": "mus_musculus",
+    "source": "https://rest.ensembl.org/lookup/id/ENSMUSG00000064357?content-type=application/json"
+  },
+  {
+    "id": "ENSMUSG00000064358",
+    "display_name": "mt-Co3",
+    "seq_region_name": "MT",
+    "species": "mus_musculus",
+    "source": "https://rest.ensembl.org/lookup/id/ENSMUSG00000064358?content-type=application/json"
+  },
+  {
+    "id": "ENSMUSG00000064360",
+    "display_name": "mt-Nd3",
+    "seq_region_name": "MT",
+    "species": "mus_musculus",
+    "source": "https://rest.ensembl.org/lookup/id/ENSMUSG00000064360?content-type=application/json"
+  },
+  {
+    "id": "ENSMUSG00000064370",
+    "display_name": "mt-Cytb",
+    "seq_region_name": "MT",
+    "species": "mus_musculus",
+    "source": "https://rest.ensembl.org/lookup/id/ENSMUSG00000064370?content-type=application/json"
+  }
+]
