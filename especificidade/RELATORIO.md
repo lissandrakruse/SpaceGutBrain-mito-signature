@@ -89,12 +89,23 @@ any more than they support a TMAO reading.
 sign across strata. The five-gene RNA-processing set, larger than the three genes used earlier,
 is negative in some strata and positive in others, with no stratum surviving correction.
 
-**Finding 8. The expression-matched null and the permutation test disagree, and both are
-reported.** Several modules move further than 2000 abundance-matched random gene sets
-(`p_casado_expressao` near 0) while their animal-level permutation p is large. The competitive
-null asks whether these genes move more than comparable genes; the permutation test asks whether
-the flight label explains it. Only the second respects the design, and it is the one that
-governs the conclusions above.
+**Finding 8. The one nominal discordance is robust to dropping any single animal.** Leave-one-
+animal-out was pre-specified and run for OSD-612. Removing any one of the nine animals keeps the
+sign in 9 of 9 cases, with the difference between -1.25 and -0.90 and p between 0.018 and 0.036.
+With the mitochondrial genes removed from the normalization total the sign also holds 9 of 9,
+though p reaches 0.071 on some drops. Per-animal values are in `resultados/leave_one_out.csv`.
+This robustness is about one anti-TMAO result in one tissue; it does not rescue any TMAO-like
+pattern, because there is none to rescue.
+
+**Finding 9. The expression-matched null and the permutation test disagree, and the permutation
+test is the one that governs the conclusions.** Several modules move further than 2000
+abundance-matched random gene sets (`p_casado_expressao` near 0) while their animal-level
+permutation p is large. Two reasons to distrust the small matched values. First, the competitive
+null asks whether these genes move more than comparable genes, which is a different question
+from whether the flight label explains the movement. Second, and more seriously, the real gene
+sets are internally correlated — the mitochondrial transcripts extremely so — while the random
+matched sets are not, so the null distribution is too narrow and its p-values are
+anti-conservative. They are reported for completeness and are not used to support any claim.
 
 ## Hypotheses, clearly marked as such
 
@@ -147,8 +158,9 @@ stays untested.
 ## Reproduce
 
 ```
-python3 -I analise.py      # scores, permutations, matched nulls, compositional test
-python3 -I figuras.py      # figures and permutation floors
+OSDR_DIR=/path/to/osdr python3 -I analise.py   # scores, permutations, matched nulls, compositional test
+OSDR_DIR=/path/to/osdr python3 -I figuras.py   # figures and permutation floors
+python3 -I loo.py                              # leave-one-animal-out for nominal results
 ```
 Inputs are the public NASA files listed in the earlier repository's `results/manifest.csv` and
 `results/rrrm2_manifest.csv`, verified by SHA-256. Python 3.13.18, pandas 3.0.5, numpy 2.5.3,

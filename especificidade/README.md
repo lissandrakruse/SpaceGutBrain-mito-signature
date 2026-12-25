@@ -13,6 +13,8 @@ report in English, with every result labelled Finding, Limitation or Hypothesis.
 | `RELATORIO.md` | the technical report |
 | `analise.py` | scores, exact permutations, expression-matched nulls, compositional test |
 | `figuras.py` | figures and permutation floors |
+| `loo.py` | leave-one-animal-out for every nominally significant result |
+| `resultados/leave_one_out.csv` | per-animal leave-one-out values |
 | `resultados/escores.csv` | every score, p-value, adjusted value, permutation floor and gene coverage |
 | `resultados/fig1_discordancia.png` | all 13 strata against the quadrant a TMAO signature predicts |
 | `resultados/fig2_composicional.png` | discordance with and without the mitochondrial genes in the normalization total |
